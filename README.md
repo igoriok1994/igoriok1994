@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Igor Vilghelm
 
-<!--
-**igoriok1994/igoriok1994** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer and software engineer based in Vilnius (`JS/TS`, `React`, `PHP / Phalcon`). I build fast, zero-bloat browser tools and libraries.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[NextGrid](https://grid.nextjs.lt/)** — Framework-agnostic TypeScript data grid with bounded DOM virtualization and zero runtime dependencies.
+- **[CocktailLab](https://cocktaillab.nextjs.lt/)** — Interactive cocktail calculator with density layering, dilution math, ABV/nutrition stats, and 100+ recipes.
+- **[NextSQL](https://sql.nextjs.lt/)** — 100% local in-browser SQL analytics workbench.
+- **[DLMS/COSEM Frame Inspector](https://dlms.nextjs.lt/)** — Browser-based DLMS/COSEM frame decoder that runs completely offline.
+- **[nextjs.lt](https://nextjs.lt/)** — Hub of my free web apps.
+
+### Links
+
+- Website: [vilghelm.eu](https://vilghelm.eu/)
+- CV: [cv.vilghelm.eu](https://cv.vilghelm.eu/)
+- About: [about.me/vilghelm](https://about.me/vilghelm)
